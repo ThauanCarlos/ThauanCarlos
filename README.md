@@ -37,7 +37,19 @@ Sou **Engenheiro de Software Júnior** e gosto de transformar tarefas manuais em
 
 ## 🚀 Projetos em destaque
 
-### 🧮 [Calculadora 3D Para Vendas](https://github.com/ThauanCarlos/Calculadora3D-Para-Vendas)
+### ✅ [Sistema de Tarefas](https://github.com/ThauanCarlos/sistema-tarefas-cicd)
+
+API REST em **Python** e **Flask** para criar, listar, concluir e excluir tarefas, com testes automatizados, Docker e pipeline de CI/CD.
+
+### 👁️ [Detector de Objetos](https://github.com/ThauanCarlos/Detectar_Objetos)
+
+Detecção de objetos em tempo real pela webcam, com **Python**, **OpenCV** e **YOLOv3**.
+
+### 💡 [Tabuada com Arduino](https://github.com/ThauanCarlos/Tabuada-Arduino)
+
+Jogo de tabuada em **Python** que acende LEDs em um **Arduino** conforme a resposta.
+
+### 🧮 Calculadora 3D Para Vendas
 
 Site que calcula o preço de venda de produtos feitos em impressão 3D, considerando o peso da peça, o valor do filamento e a taxa da loja. Permite escolher entre Shopee, Mercado Livre e TikTok.
 
@@ -45,7 +57,7 @@ Site que calcula o preço de venda de produtos feitos em impressão 3D, consider
 
 Assistente de desktop em **Python** que controla o computador por comandos de voz em português, abre programas, organiza arquivos e usa IA local com **Ollama**.
 
-### 🚚 [Vida de Entregador](https://github.com/ThauanCarlos/vida-de-entregador)
+### 🚚 Vida de Entregador
 
 Jogo com visual em blocos que simula a rotina de um entregador: o jogador percorre a cidade, ganha dinheiro com as entregas e melhora o veículo.
 
